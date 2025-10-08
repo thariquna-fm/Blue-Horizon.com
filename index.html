@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link
+        href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+        rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css">
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+
+    <title>Blue Horizon | TOUR & TRAVEL </title>
+</head>
+<body>
+        <!-- Navbar -->
+    <nav>
+        <div class="nav__header">
+            <div class="nav__logo">
+                <a href="#" class="logo"><span>Blue</span> Horizon</a>
+            </div>
+            <div class="nav__menu__btn" id="menu-btn">
+                <i class="ri-menu-line"></i>
+            </div>
+        </div>
+        <ul class="nav__links" id="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#destination">TOUR</a></li>
+            <li><a href="#layanan-kami">SERVICES</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+            <li><a href="#">BOOK TRIP</a></li>
+        </ul>
+        <div class="nav__btns">
+            <button class="btn">BOOK TRIP</button>
+        </div>
+    </nav>
+        <!-- Hero section -->
+    <header id="home">
+        <div class="header__container">
+            <div class="header__content">
+               
+                <h1>Discover Indonesia with Blue <span>Horizon</span></h1>
+                 <p>Nikmati pengalaman perjalanan tak terlupakan ke berbagai destinasi indah di seluruh Indonesia bersama layanan tur profesional kami</p>
+                <div class="header__btns">
+                    <button class="btn">Pesan perjalanan</button>
+                </div>
+            </div>
+            <div class="header__image">
+                <img src="gambar/header.png" alt="header">
+            </div>
+        </div>
+    </header>
+        <!-- ABOUT -->
+    <section class="section__container about__container" id="about">
+        <div class="about__image">
+            <img src="gambar/about.jpg" alt="about" />
+        </div>
+        <div class="about__content">
+            <h4>Tentang Kami.</h4>
+            <p>
+                Blue Horizon Tour & Travel berdiri atas semangat untuk menghadirkan pengalaman perjalanan yang otentik dan mengesankan di seluruh penjuru Indonesia. Dengan fokus pada layanan profesional, kenyamanan, dan keamanan, kami ingin lebih dari sekadar membawa klien ke destinasi melainkan ikut menciptakan kenangan yang tak terlupakan.
+            </p>
+            <p>
+                Kami menyediakan paket wisata yang terjangkau dan fleksibel, mulai dari wisata alam, budaya, kuliner, hingga adventure ringan. Semuanya dirancang agar sesuai dengan keinginan dan anggaran Anda, tanpa mengurangi kualitas pelayanan.
+            </p>
+            <p>
+                Tim kami terdiri dari travel enthusiasts yang memahami setiap sudut keindahan Indonesia baik pulau tropis, pegunungan, maupun kota-bersejarah. Setiap anggota tim membawa keahlian mereka masing-masing: perencanaan rute, pemilihan akomodasi nyaman, kolaborasi dengan pemandu lokal, dan dukungan penuh agar perjalanan Anda lancar dan menyenangkan.
+            </p>
+            <p>
+                Di Blue Horizon, kami percaya bahwa perjalanan itu bukan hanya soal destinasi, tapi tentang bagaimana cara kita sampai di sana. Bagaimana cara kita melihat, merasakan, dan menghargai setiap momen. Bergabunglah bersama kami, dan mari jelajahi Indonesia dengan penuh arti dan keindahan.
+            </p>
+            <div class="about__btn">
+                <button class="btn">
+                    Pelajari Lebih Lanjut
+                    <span><i class="ri-arrow-right-line"></i></span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+            <!-- VISI & MISI -->
+    <section class="vision-mission section_container" id="vision-mission">
+        <h2 class="section_header">Visi & Misi</h2>
+        <p class="section_subheader">
+            Komitmen Blue Horizon untuk menghadirkan perjalanan berkesan dan pariwisata berkelanjutan di Indonesia.
+        </p>
+
+        <div class="vision-mission__grid">
+            <!-- VISI -->
+            <div class="vision-mission__card">
+                <div class="icon"><i class="ri-eye-line"></i></div>
+                    <h3>Visi</h3>
+                    <p>
+                        Menjadi penyedia layanan tour & travel terbaik di Indonesia yang menghadirkan
+                        pengalaman perjalanan otentik, berkesan, dan berkelanjutan dengan mengutamakan
+                        kenyamanan serta kepuasan pelanggan.
+                    </p>
+                </div>
+
+                <!-- MISI -->
+                <div class="vision-mission__card">
+                <div class="icon"><i class="ri-flag-line"></i></div>
+                <h3>Misi</h3>
+                <ul>
+                    <li><i class="ri-plane-line"></i> Memberikan pelayanan profesional dan terpercaya.</li>
+                    <li><i class="ri-earth-fill"></i> Memperkenalkan keindahan alam & budaya Indonesia ke dunia.</li>
+                    <li><i class="ri-hand-heart-line"></i> Mendukung pariwisata lokal yang berkelanjutan.</li>
+                    <li><i class="ri-lightbulb-line"></i> Menghadirkan paket wisata inovatif sesuai kebutuhan.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+        <!-- Destinasi -->
+    <section class="section__container destination__container" id="destination">
+        <h2 class="section__header">Destinasi Populer</h2>
+        <p class="section__description" id="psubheader">
+            Temukan pesona wisata terbaik Nusantara
+        </p>
+
+        <div class="destination__grid">
+            <div class="destination__card">
+            <img src="gambar/komodo.jpg" alt="destination" />
+                <div class="destination__card__details">
+                    <div>
+                        <h4>Taman Nasional Komodo</h4>
+                        <p>Manggarai Barat, NTT</p>
+                    </div>
+                    <div class="destination__rating">
+                        <span><i class="ri-star-fill"></i>4.8</span> 
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination__card">
+                <img src="gambar/nusapenida.webp" alt="destination" />
+                <div class="destination__card__details">
+                    <div>
+                        <h4>Nusa Penida Island</h4>
+                        <p>Klungkung, Bali</p>
+                    </div>
+                    <div class="destination__rating">
+                        <span><i class="ri-star-fill"></i>4.8</span> 
+                    </div>
+                </div>
+            </div>
+
+            <div class="destination__card">
+                <img src="gambar/borobudur.jpg" alt="destination" />
+                <div class="destination__card__details">
+                    <div>
+                    <h4>Candi Borobudur</h4>
+                    <p>Magelang, Jawa Tengah</p>
+                    </div>
+                    <div class="destination__rating">
+                        <span><i class="ri-star-fill"></i>4.8</span> 
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="destination__grid">
+            <div class="destination__card">
+                <img src="gambar/rajaampat.jpg" />
+                    <div class="destination__card__details">
+                        <div>
+                            <h4>Raja Ampat Island</h4>
+                            <p>Raja Ampat, Papua Barat Daya</p>
+                        </div>
+                        <div class="destination__rating">
+                            <span><i class="ri-star-fill"></i>4.9</span> 
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination__card">
+                    <img src="gambar/gunungbromo.jpg" alt="destination" />
+                    <div class="destination__card__details">
+                        <div>
+                            <h4>Gunung Bromo</h4>
+                            <p>Malang, Jawa Timur</p>
+                        </div>
+                        <div class="destination__rating">
+                            <span><i class="ri-star-fill"></i>4.9</span> 
+                        </div>
+                    </div>
+                </div>
+
+                <div class="destination__card">
+                    <img src="gambar/toba.jpg" alt="destination" />
+                    <div class="destination__card__details">
+                        <div>
+                        <h4>Danau Toba</h4>
+                        <p>Toba, Sumatera Utara</p>
+                        </div>
+                        <div class="destination__rating">
+                            <span><i class="ri-star-fill"></i>4.8</span> 
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section__container layanankami__container" id="layanan-kami">
+        <h2 class="section__header">Layanan Kami</h2>
+        <p class="section__description">
+            Memberikan pengalaman perjalanan profesional, nyaman, dan tak terlupakan.
+        </p>
+
+        <div class="layanan__grid">
+            <!-- CARD 1 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-earth-line"></i></span>
+                    <h4>Paket Wisata ke Seluruh Penjuru Indonesia</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-earth-line"></i></span>
+                    <h4>Paket Wisata ke Seluruh Penjuru Indonesia</h4>
+                    <p>Nikmati perjalanan menyenangkan dengan destinasi seluruh penjuru Indonesia dengan paket lengkap & fleksibel.</p>
+                </div>
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-flight-takeoff-line"></i></span>
+                    <h4>Pemesanan Tiket Transportasi</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-flight-takeoff-line"></i></span>
+                    <h4>Pemesanan Tiket Transportasi</h4>
+                    <p>Layanan tiket pesawat, kereta, dan kapal dengan harga terbaik serta proses cepat & mudah.</p>
+                </div>
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-hotel-line"></i></span>
+                    <h4>Akomodasi & Hotel Partner</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-hotel-line"></i></span>
+                    <h4>Akomodasi & Hotel Partner</h4>
+                    <p>Kami bekerja sama dengan hotel ternama untuk kenyamanan Anda selama berlibur.</p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-car-line"></i></span>
+                    <h4>Sewa Kendaraan & Shuttle Service</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-car-line"></i></span>
+                    <h4>Sewa Kendaraan & Shuttle Service</h4>
+                    <p>Tersedia pilihan mobil, bus, hingga kendaraan premium dengan sopir profesional.</p>
+                </div>
+            </div>
+
+            <!-- CARD 5 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-briefcase-line"></i></span>
+                    <h4>Tur Korporat & Insentif</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-briefcase-line"></i></span>
+                    <h4>Tur Korporat & Insentif</h4>
+                    <p>Layanan perjalanan perusahaan, outing karyawan, hingga insentif bisnis yang dirancang khusus.</p>
+                </div>
+            </div>
+
+            <!-- CARD 6 -->
+            <div class="layanan__card">
+                <div class="layanan__card__bg">
+                    <span><i class="ri-passport-line"></i></span>
+                    <h4>Dokumentasi & Pengurusan Visa</h4>
+                </div>
+                <div class="layanan__card__content">
+                    <span><i class="ri-passport-line"></i></span>
+                    <h4>Dokumentasi & Pengurusan Visa</h4>
+                    <p>Urus dokumen perjalanan, paspor, atau visa Anda dengan mudah bersama tim ahli kami.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+        <!-- Banner -->
+    <section class="section__container banner__container">
+        <div class="banner__card">
+            <h4><b>10+</b></h4>
+            <p><b>Years Experinace</b></p>
+        </div>
+
+        <div class="banner__card">
+            <h4><b>20K</b></h4>
+            <p><b>Happy Clients</b></p>
+        </div>
+
+        <div class="banner__card">
+            <h4><b>4.9</b></h4>
+            <p><b>Overall Ratings</b></p>
+        </div>
+    </section>
+
+        <!-- client -->
+    <section class="section__container client__container">
+        <h2 class="section__header">
+             Apa Kata Client Kami?
+        </h2>
+        <p class="section__description" id="pclient">
+           Testimoni dari pelanggan yang sudah merasakan pengalaman berlibur bersama Blue Horizon
+        </p>
+        
+        <div class="swiper">
+        
+            <div class="swiper-wrapper">
+             
+                <div class="swiper-slide">
+                    <div class="client__card">
+                        <div class="client__content">
+                            <div class="client__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                            </div>
+                            <p>Paket ke Bali sangat spesial! Semua detail diperhatikan, dari akomodasi sampai transportasi. Terima kasih Blue Horizon untuk kenangan indah kami.</p>
+                        </div>
+                        <div class="client__details">
+                            <img src="gambar/client-1.jpg" alt="client">
+
+                            <div>
+                                <h4>
+                                   Andi Pratama
+                                </h4>
+                                <h5>Business Owner</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="swiper-slide">
+                    <div class="client__card">
+                        <div class="client__content">
+                            <div class="client__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                            </div>
+                            <p>Pengalaman liburan ke Raja Ampat bersama Blue Horizon sangat memuaskan! Pelayanan profesional, itinerary yang well-planned, dan pemandu yang ramah. Recommended banget!</p>
+                        </div>
+                        <div class="client__details">
+                            <img src="gambar/client-2.jpg" alt="client">
+
+                            <div>
+                                <h4>
+                                    Sarah Wijaya
+                                </h4>
+                                <h5>Travel Blogger</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="swiper-slide">
+                    <div class="client__card">
+                        <div class="client__content">
+                            <div class="client__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                            </div>
+                            <p>Tur korporat untuk 50 karyawan berjalan lancar berkat Blue Horizon. Semua terorganisir dengan baik, dari tiket sampai akomodasi. Partner yang terpercaya!</p>
+                        </div>
+                        <div class="client__details">
+                            <img src="gambar/client-3.jpg" alt="client">
+
+                            <div>
+                                <h4>
+                                    Lisa Darmawan
+                                </h4>
+                                <h5>HR Manager</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+               
+                <div class="swiper-slide">
+                    <div class="client__card">
+                        <div class="client__content">
+                            <div class="client__rating">
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                                <span><i class="ri-star-fill"></i></span>
+                            </div>
+                            <p>Pengalaman pertama naik Gunung Bromo dengan Blue Horizon sangat aman dan nyaman. Sopir berpengalaman dan peralatan lengkap. Pasti akan repeat order!</p>
+                        </div>
+                        <div class="client__details">
+                            <img src="gambar/client-4.jpg" alt="client">
+
+                            <div>
+                                <h4>
+                                    Rudi Hartono     
+                                </h4>
+                                <h5>Adventure Enthusiast</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- our team  -->
+
+    <section class="section__container ourteam__container">
+        <h2 class="section__header">Our Team</h2>
+        <div class="swiper team-swiper">
+            <div class="swiper-wrapper">
+            
+            <div class="swiper-slide">
+                <div class="team__card">
+                <div class="circle">
+                    <div class="img__container">
+                    <img src="gambar/thq.jpg" alt="">
+                    </div>
+                </div>
+                <div class="content__team">
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></i></a>
+                    <h3>M. Thariquna Faizzatu M</h3>
+                    <div class="textIcon">
+                    <h4>Content Writer & Programer</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="team__card">
+                <div class="circle">
+                    <div class="img__container">
+                    <img src="gambar/raisya.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="content__team">
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></i></a>
+                    <h3>Raisya Rachman Fairuzia</h3>
+                    <div class="textIcon">
+                    <h4>Programer</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="team__card">
+                <div class="circle">
+                    <div class="img__container">
+                    <img src="gambar/ryu.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="content__team">
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></i></a>
+                    <h3>Ryu Firman Wahyuaji</h3>
+                    <div class="textIcon">
+                    <h4>Programer</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="team__card">
+                <div class="circle">
+                    <div class="img__container">
+                    <img src="gambar/adzim.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="content__team">
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></i></a>
+                    <h3>Muhammad Fauzul A</h3>
+                    <div class="textIcon">
+                    <h4>Programer</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="team__card">
+                <div class="circle">
+                    <div class="img__container">
+                    <img src="gambar/lutpi.jpeg" alt="">
+                    </div>
+                </div>
+                <div class="content__team">
+                    <a href="#"><i class="ri-linkedin-fill"></i></a>
+                    <a href="#"><i class="ri-instagram-line"></i></a>
+                    <a href="#"><i class="ri-github-fill"></i></i></a>
+                    <h3>Kholid Lutfi Sadawi </h3>
+                    <div class="textIcon">
+                    <h4>Programer</h4>
+                    <a href="#"><i class="ri-arrow-right-line"></i></a>
+                    </div>
+                </div>
+                </div>
+            </div>
+
+    </section>   
+
+  <footer id="contact">
+      <div class="section__container footer__container">
+        <div class="footer__col">
+          <div class="footer__logo">
+            <a href="#" class="logo"><span>Blue</span> Horizon</a>
+          </div>
+          <p>
+           Perjalanan Anda adalah cerita yang berharga. Bersama kami, setiap langkah direncanakan dengan detail agar menghasilkan pengalaman yang tak tergantikan.
+          </p>
+          <ul class="footer__socials">
+            <li>
+              <a href="#"><i class="ri-facebook-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-instagram-line"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-youtube-line"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Flights</a></li>
+            <li><a href="#">Hotels</a></li>
+            <li><a href="#">Cruise</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Contact Us</h4>
+          <ul class="footer__links">
+            <li>
+              <a href="#">
+                <span><i class="ri-phone-fill"></i></span> +62 878 5432 3210
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-record-mail-line"></i></span> info@bluehorizon
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <span><i class="ri-map-pin-2-fill"></i></span> Kota Batu, Indonesia
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Subscribe</h4>
+          <form action="/">
+            <input type="text" placeholder="Enter your email" />
+            <button class="btn">Subscribe</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bar">
+        Copyright © 2025 Blue Horizon. All rights reserved.
+      </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="main.js"></script>
+</body>
+</html>
